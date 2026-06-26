@@ -1,0 +1,10 @@
+package com.prajwal;
+
+public class IterfaceDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
